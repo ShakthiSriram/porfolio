@@ -31,46 +31,25 @@
   </header>
 
   <main>
-    <section class="hero" aria-labelledby="heroTitle">
-      <div class="hero-grid">
-        <div class="hero-kicker reveal">PORTFOLIO / 2026</div>
-        <div class="hero-status reveal">
-          <span class="status-dot"></span>
-          <span>Based in Salzburg, Austria</span>
+    <section class="home-hero" aria-labelledby="heroTitle">
+      <div class="home-intro">
+        <div class="intro-copy">
+          <p class="eyebrow reveal">PORTFOLIO / 2026 · SALZBURG, AUSTRIA</p>
+          <h1 id="heroTitle" class="reveal">Hello, I’m<br><em>Shakthi.</em></h1>
+          <p class="intro-role reveal">Geo-Data Science researcher · Erasmus Mundus scholar</p>
+          <p class="intro-summary reveal">I’m pursuing the Copernicus Master in Digital Earth, bringing together geospatial science, machine learning, and remote sensing to better understand our changing planet—from Earth’s ecosystems to the surfaces of other worlds.</p>
+          <a class="intro-contact reveal" href="mailto:shakthisriram2003@gmail.com">Let’s connect <span aria-hidden="true">↗</span></a>
         </div>
+        <figure class="portrait-frame reveal">
+          <img src="NB%2006-27-2024-272.jpg" alt="Shakthi Sriram">
+          <figcaption><span>SHAKTHI SRIRAM S</span><span>GEO-DATA SCIENCE / 2026</span></figcaption>
+        </figure>
       </div>
-
-      <div class="hero-heading">
-        <p class="eyebrow reveal">MACHINE LEARNING × EARTH SYSTEMS</p>
-        <h1 id="heroTitle" class="reveal">Reading the planet<br><em>through data.</em></h1>
-      </div>
-
-      <div class="hero-bottom">
-        <p class="hero-summary reveal">Geo-Data Science researcher exploring how deep learning, remote sensing, and planetary science can address climate and environmental challenges.</p>
-        <a class="orbit-link reveal" href="internships.html" aria-label="Explore my research experience">
-          <span>Explore work</span>
-          <svg viewBox="0 0 80 80" aria-hidden="true">
-            <circle cx="40" cy="40" r="38"></circle>
-            <path d="M32 40h16M42 34l6 6-6 6"></path>
-          </svg>
-        </a>
-      </div>
-    </section>
-
-    <section class="signal-strip" aria-label="Areas of expertise">
-      <div class="signal-track">
-        <span>REMOTE SENSING</span><b>✦</b>
-        <span>DEEP LEARNING</span><b>✦</b>
-        <span>CLIMATE SCIENCE</span><b>✦</b>
-        <span>GEOSPATIAL AI</span><b>✦</b>
-        <span>PLANETARY SCIENCE</span><b>✦</b>
-        <span aria-hidden="true">REMOTE SENSING</span><b aria-hidden="true">✦</b>
-        <span aria-hidden="true">DEEP LEARNING</span><b aria-hidden="true">✦</b>
-      </div>
+      <p class="home-scroll-hint" aria-hidden="true">SCROLL TO EXPLORE <span>↓</span></p>
     </section>
 
     <section class="index-section" aria-labelledby="indexTitle">
-      <h2 id="indexTitle">Explore the archive</h2>
+      <h2 id="indexTitle">Explore my portfolio</h2>
       <nav class="index-ribbon" aria-label="Portfolio sections">
         <a href="internships.html"><span>01</span> Internships <span class="ribbon-arrow" aria-hidden="true">↗</span></a>
         <a href="education.html"><span>02</span> Education <span class="ribbon-arrow" aria-hidden="true">↗</span></a>
@@ -79,23 +58,44 @@
       </nav>
     </section>
 
-    <section class="section research-section">
+    <section class="logos-section" aria-labelledby="logosTitle">
+      <div class="logos-heading">
+        <p class="section-number">LEARNING ACROSS BORDERS</p>
+        <h2 id="logosTitle">Institutions & support</h2>
+      </div>
+      <div class="logos-grid">
+        <div class="logo-card reveal"><img src="UNI_SBG_logo.png" alt="University of Salzburg"><span>University of Salzburg</span></div>
+        <div class="logo-card reveal"><img src="ubs_logo.png" alt="Université Bretagne Sud"><span>Université Bretagne Sud</span></div>
+        <div class="logo-card logo-eu reveal"><img src="EN%20Co-funded%20by%20the%20EU_POS.jpg" alt="Co-funded by the European Union"><span>Erasmus Mundus</span></div>
+      </div>
+    </section>
+
+    <section class="section research-section" aria-labelledby="researchTitle">
       <div class="section-heading reveal">
-        <p class="section-number">SELECTED RESEARCH</p>
-        <h2>From field observations<br>to planetary surfaces.</h2>
+        <p class="section-number">A CLOSER LOOK</p>
+        <h2 id="researchTitle">Follow a research thread.</h2>
+      </div>
+      <div class="research-explorer">
+        <div class="research-filters" role="group" aria-label="Filter research by topic">
+          <button type="button" class="research-filter active" aria-pressed="true" data-filter="all">All work</button>
+          <button type="button" class="research-filter" aria-pressed="false" data-filter="planetary">Planetary science</button>
+          <button type="button" class="research-filter" aria-pressed="false" data-filter="remote">Remote sensing</button>
+          <button type="button" class="research-filter" aria-pressed="false" data-filter="machine-learning">Machine learning</button>
+        </div>
+        <p class="research-filter-status" aria-live="polite">Showing all 3 research highlights</p>
       </div>
       <div class="research-list">
-        <article class="research-row reveal">
+        <article class="research-row reveal" data-topics="planetary machine-learning">
           <span class="research-index">01</span>
           <div><p>2025 · Lunar and Planetary Science Conference</p><h3>Leveraging ChemCam RMI images using computer vision for geo-chemical analysis</h3></div>
           <span class="research-type">CV / PLANETARY</span>
         </article>
-        <article class="research-row reveal">
+        <article class="research-row reveal" data-topics="remote machine-learning">
           <span class="research-index">02</span>
           <div><p>2024 · IEEE IGARSS</p><h3>Damage assessment of cyclone impacts on mangrove forests using remote sensing</h3></div>
           <span class="research-type">CHANGE DETECTION</span>
         </article>
-        <article class="research-row reveal">
+        <article class="research-row reveal" data-topics="remote machine-learning">
           <span class="research-index">03</span>
           <div><p>2024 · ICMLBDA</p><h3>Boosting adversarial robustness on the UC Merced satellite image dataset</h3></div>
           <span class="research-type">ADVERSARIAL ML</span>
@@ -112,6 +112,8 @@
     <div class="footer-links">
       <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
       <span>Salzburg / Chennai</span>
+      <button class="copy-email" type="button" data-email="shakthisriram2003@gmail.com">Copy email</button>
+      <span class="copy-status" aria-live="polite"></span>
     </div>
   </footer>
 
