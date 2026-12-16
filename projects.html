@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selected Builds | Shakthi Sriram S</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="projects">
+  <canvas id="earthCanvas" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">SS</span><span class="brand-copy">SHAKTHI SRIRAM S<small>GEO-DATA SCIENTIST</small></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainNav"><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav"><a href="index.html">01 / Home</a><a href="internships.html">02 / Internships</a><a href="education.html">03 / Education</a><a class="active" href="projects.html">04 / Projects</a><a href="volunteering.html">05 / Beyond Work</a></nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <p class="eyebrow reveal">04 / COURSE & RESEARCH PROJECTS</p>
+      <h1 class="reveal">Selected<br><em>builds</em></h1>
+      <div class="page-hero-meta reveal"><p>Applied geospatial systems, environmental analysis, and machine learning projects.</p><div><span>04</span><small>PROJECTS</small></div></div>
+    </section>
+
+    <section class="section projects-section">
+      <div class="project-grid">
+        <article class="project-card project-large reveal">
+          <div class="project-visual bathymetry-visual"><img src="assets/Arcschematic.png" alt="GIS route and decision model schematic"><span>76%</span><small>MODEL ACCURACY</small></div>
+          <div class="project-copy"><div class="project-meta"><span>GEOSPATIAL ML</span><span>2025</span></div><h3>Lake bathymetry estimation using Sentinel-2 and machine learning</h3><p>Measured lake bathymetry with echo-sounder field surveys, correlated field observations with Sentinel-2 imagery, and trained a model to estimate water depth.</p><div class="course-tags"><span>Sentinel-2</span><span>Regression</span><span>Rasterio</span></div></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-visual landslide-visual"><img src="assets/poster.png" alt="Poster for the automated landslide detection project"><span class="visual-label">LANDSLIDE DETECTION</span></div>
+          <div class="project-copy"><div class="project-meta"><span>RISK MODELING</span><span>2024</span></div><h3>Automatic landslide detection</h3><p>Generated nine terrain parameters from satellite imagery and compared Random Forest, SVM, and Naive Bayes classifiers.</p><div class="course-tags"><span>Random Forest</span><span>SVM</span></div></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-visual cyclone-visual"><img src="assets/GH 24 Shakthi Sriram.png" alt="Cyclone mangrove forest damage assessment poster"></div>
+          <div class="project-copy"><div class="project-meta"><span>DISASTER MAPPING</span><span>2023</span></div><h3>Damage assessment · BulBul Cyclone 2019</h3><p>Analyzed cyclone impacts across the Sundarbans mangrove forest using NDVI and machine learning. Winner of the IIT Bombay FOSSEE Mapathon 2023.</p><div class="course-tags"><span>NDVI</span><span>QGIS</span></div><a class="document-link" href="assets/Forest cover-01.jpg" target="_blank">Forest cover analysis ↗</a><a class="document-link" href="assets/Ndvi_Analysis-01.jpg" target="_blank">NDVI analysis ↗</a></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-visual signal-visual"><img src="assets/prj.png" alt="Signal Safari application interface"></div>
+          <div class="project-copy"><div class="project-meta"><span>DATA VISUALIZATION</span><span>TEAM LEAD</span></div><h3>Mobile Signal Strength Mapping · Signal Safari</h3><p>Built a real-time campus-wide mobile signal strength map using interpolation from sensor readings. Led a team of nine and won project displays at three national symposiums.</p><div class="course-tags"><span>Interpolation</span><span>Web Mapping</span><span>Team Leadership</span></div><a class="document-link" href="assets/SIGNAL SAFARI_Report.pdf" target="_blank">Project report ↗</a></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div><p>LET’S CONNECT</p><a href="mailto:shakthisriram2003@gmail.com">shakthisriram2003@gmail.com</a></div><div class="footer-links"><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a><span>Salzburg / Chennai</span></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

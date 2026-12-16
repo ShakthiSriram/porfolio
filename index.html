@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Shakthi Sriram S — Geo-Data Science, remote sensing, and machine learning.">
+  <title>Shakthi Sriram S | Geo-Data Science</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+  <canvas id="earthCanvas" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Back to home">
+      <span class="brand-mark">SS</span>
+      <span class="brand-copy">SHAKTHI SRIRAM S<small>GEO-DATA SCIENTIST</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+      <a class="active" href="index.html">01 / Home</a>
+      <a href="internships.html">02 / Internships</a>
+      <a href="education.html">03 / Education</a>
+      <a href="projects.html">04 / Projects</a>
+      <a href="volunteering.html">05 / Beyond Work</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-grid">
+        <div class="hero-kicker reveal">PORTFOLIO / 2026</div>
+        <div class="hero-status reveal">
+          <span class="status-dot"></span>
+          <span>Based in Salzburg, Austria</span>
+        </div>
+      </div>
+
+      <div class="hero-heading">
+        <p class="eyebrow reveal">MACHINE LEARNING × EARTH SYSTEMS</p>
+        <h1 id="heroTitle" class="reveal">Reading the planet<br><em>through data.</em></h1>
+      </div>
+
+      <div class="hero-bottom">
+        <p class="hero-summary reveal">Geo-Data Science researcher exploring how deep learning, remote sensing, and planetary science can address climate and environmental challenges.</p>
+        <a class="orbit-link reveal" href="internships.html" aria-label="Explore my research experience">
+          <span>Explore work</span>
+          <svg viewBox="0 0 80 80" aria-hidden="true">
+            <circle cx="40" cy="40" r="38"></circle>
+            <path d="M32 40h16M42 34l6 6-6 6"></path>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <section class="signal-strip" aria-label="Areas of expertise">
+      <div class="signal-track">
+        <span>REMOTE SENSING</span><b>✦</b>
+        <span>DEEP LEARNING</span><b>✦</b>
+        <span>CLIMATE SCIENCE</span><b>✦</b>
+        <span>GEOSPATIAL AI</span><b>✦</b>
+        <span>PLANETARY SCIENCE</span><b>✦</b>
+        <span aria-hidden="true">REMOTE SENSING</span><b aria-hidden="true">✦</b>
+        <span aria-hidden="true">DEEP LEARNING</span><b aria-hidden="true">✦</b>
+      </div>
+    </section>
+
+    <section class="section index-section" id="index">
+      <div class="section-heading reveal">
+        <p class="section-number">01 — 05</p>
+        <h2>Explore the archive</h2>
+      </div>
+      <div class="index-grid">
+        <a class="index-card card-nasa reveal" href="internships.html">
+          <div class="card-meta"><span>Experience</span><span>04 entries</span></div>
+          <div class="card-visual">
+            <div class="radar-ring ring-a"></div><div class="radar-ring ring-b"></div>
+            <span class="visual-cross cross-a"></span><span class="visual-cross cross-b"></span>
+          </div>
+          <div class="card-footer"><h3>Internships</h3><span class="arrow">↗</span></div>
+        </a>
+        <a class="index-card card-education reveal" href="education.html">
+          <div class="card-meta"><span>Education</span><span>04 stages</span></div>
+          <div class="card-visual">
+            <div class="contour contour-a"></div><div class="contour contour-b"></div><div class="contour contour-c"></div>
+            <div class="coordinate">46.5197° N<br>6.6323° E</div>
+          </div>
+          <div class="card-footer"><h3>Education</h3><span class="arrow">↗</span></div>
+        </a>
+        <a class="index-card card-projects reveal" href="projects.html">
+          <div class="card-meta"><span>Projects</span><span>04 builds</span></div>
+          <div class="card-visual">
+            <div class="contour contour-a"></div><div class="contour contour-b"></div><div class="contour contour-c"></div>
+          </div>
+          <div class="card-footer"><h3>Selected builds</h3><span class="arrow">↗</span></div>
+        </a>
+        <a class="index-card card-beyond reveal" href="volunteering.html">
+          <div class="card-meta"><span>Community</span><span>05 roles</span></div>
+          <div class="card-visual">
+            <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+            <span class="planet planet-a"></span><span class="planet planet-b"></span>
+          </div>
+          <div class="card-footer"><h3>Beyond work</h3><span class="arrow">↗</span></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section research-section">
+      <div class="section-heading reveal">
+        <p class="section-number">SELECTED RESEARCH</p>
+        <h2>From field observations<br>to planetary surfaces.</h2>
+      </div>
+      <div class="research-list">
+        <article class="research-row reveal">
+          <span class="research-index">01</span>
+          <div><p>2025 · Lunar and Planetary Science Conference</p><h3>Leveraging ChemCam RMI images using computer vision for geo-chemical analysis</h3></div>
+          <span class="research-type">CV / PLANETARY</span>
+        </article>
+        <article class="research-row reveal">
+          <span class="research-index">02</span>
+          <div><p>2024 · IEEE IGARSS</p><h3>Damage assessment of cyclone impacts on mangrove forests using remote sensing</h3></div>
+          <span class="research-type">CHANGE DETECTION</span>
+        </article>
+        <article class="research-row reveal">
+          <span class="research-index">03</span>
+          <div><p>2024 · ICMLBDA</p><h3>Boosting adversarial robustness on the UC Merced satellite image dataset</h3></div>
+          <span class="research-type">ADVERSARIAL ML</span>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <p>LET’S CONNECT</p>
+      <a href="mailto:shakthisriram2003@gmail.com">shakthisriram2003@gmail.com</a>
+    </div>
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+      <span>Salzburg / Chennai</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
