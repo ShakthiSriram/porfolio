@@ -29,6 +29,50 @@ document.querySelectorAll(".expand-button").forEach((button) => {
   });
 });
 
+const researchFilters = document.querySelectorAll(".research-filter");
+const researchRows = document.querySelectorAll(".research-row[data-topics]");
+const researchStatus = document.querySelector(".research-filter-status");
+
+researchFilters.forEach((button) => {
+  button.addEventListener("click", () => {
+    const filter = button.dataset.filter;
+    const visibleRows = [];
+
+    researchFilters.forEach((filterButton) => {
+      const active = filterButton === button;
+      filterButton.classList.toggle("active", active);
+      filterButton.setAttribute("aria-pressed", String(active));
+    });
+
+    researchRows.forEach((row) => {
+      const matches = filter === "all" || row.dataset.topics.split(" ").includes(filter);
+      row.hidden = !matches;
+      if (matches) visibleRows.push(row);
+    });
+
+    if (researchStatus) {
+      const topic = button.textContent.trim().toLowerCase();
+      const label = filter === "all" ? "research highlights" : `${topic} highlights`;
+      researchStatus.textContent = `Showing ${visibleRows.length} ${label}`;
+    }
+  });
+});
+
+document.querySelector(".copy-email")?.addEventListener("click", (event) => {
+  const button = event.currentTarget;
+  const status = document.querySelector(".copy-status");
+  if (!navigator.clipboard || !status) {
+    if (status) status.textContent = "Copy unavailable — use the email link above";
+    return;
+  }
+
+  navigator.clipboard.writeText(button.dataset.email).then(() => {
+    status.textContent = "Email copied";
+  }).catch(() => {
+    status.textContent = "Copy unavailable — use the email link above";
+  });
+});
+
 const canvas = document.getElementById("earthCanvas");
 const context = canvas?.getContext("2d");
 let width = 0;
